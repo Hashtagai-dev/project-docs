@@ -1,0 +1,14 @@
+{
+  "name": "project-docs",
+  "version": "1.0.0",
+  "kind": "architecture",
+  "entry": "README.md",
+  "description": "Project documentation that lets anyone, person or agent, continue without the chat history: vision, dated decisions, proposals, open questions, current status, structures, roadmap and experiments. Templates, a CLAUDE.md entry point, examples, and skills to start the docs and to record each session.",
+  "image": "assets/icon.png",
+  "layers": [],
+  "stack": [
+    "Markdown"
+  ],
+  "license": "MIT",
+  "origin": "Hashtag AI (original content)"
+}
